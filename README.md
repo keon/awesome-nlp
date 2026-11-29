@@ -126,6 +126,7 @@ General Machine Learning
 * [Sebastian Ruder's Newsletter](https://newsletter.ruder.io/) for commentary on the best of NLP research.
 * [How To Label Data](https://www.lighttag.io/how-to-label-data/) guide to managing larger linguistic annotation projects
 * [Depends on the Definition](https://www.depends-on-the-definition.com/) collection of blog posts covering a wide array of NLP topics with detailed implementation
+* [Text Annotation Tools Compared](https://dataannotationtools.com/text-annotation-tools) side by side comparison of 14 tools for NER, classification and relation labeling, with license, where each runs and published price
 
 Introductions and Guides to NLP
 
