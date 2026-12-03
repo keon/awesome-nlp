@@ -105,12 +105,12 @@ Where to follow current NLP research:
 ## Prominent NLP Research Labs
 [Back to Top](#contents)
 
-* [The Berkeley NLP Group](http://nlp.cs.berkeley.edu/index.shtml) - Notable contributions include a tool to reconstruct long dead languages, referenced [here](https://www.bbc.com/news/science-environment-21427896) and by taking corpora from 637 languages currently spoken in Asia and the Pacific and recreating their descendant.
+* [The Berkeley NLP Group](https://nlp.cs.berkeley.edu/) - Notable contributions include a tool to reconstruct long dead languages, referenced [here](https://www.bbc.com/news/science-environment-21427896) and by taking corpora from 637 languages currently spoken in Asia and the Pacific and recreating their descendant.
 * [Language Technologies Institute, Carnegie Mellon University](http://www.cs.cmu.edu/~nasmith/nlp-cl.html) - Notable projects include [Avenue Project](http://www.cs.cmu.edu/~avenue/), a syntax driven machine translation system for endangered languages like Quechua and Aymara and previously, [Noah's Ark](http://www.cs.cmu.edu/~ark/) which created [AQMAR](http://www.cs.cmu.edu/~ark/AQMAR/) to improve NLP tools for Arabic.
 * [NLP research group, Columbia University](http://www1.cs.columbia.edu/nlp/index.cgi) - Responsible for creating BOLT ( interactive error handling for speech translation systems) and an un-named project to characterize laughter in dialogue.
 * [The Center or Language and Speech Processing, John Hopkins University](http://clsp.jhu.edu/) - Recently in the news for developing speech recognition software to create a diagnostic test or Parkinson's Disease, [here](https://www.clsp.jhu.edu/2019/03/27/speech-recognition-software-and-machine-learning-tools-are-being-used-to-create-diagnostic-test-for-parkinsons-disease/#.XNFqrIkzYdU).
 * [Computational Linguistics and Information Processing Group, University of Maryland](https://wiki.umiacs.umd.edu/clip/index.php/Main_Page) - Notable contributions include [Human-Computer Cooperation or Word-by-Word Question Answering](http://www.umiacs.umd.edu/~jbg/projects/IIS-1652666) and modeling development of phonetic representations. 
-* [Penn Natural Language Processing, University of Pennsylvania](https://nlp.cis.upenn.edu/) - famous for creating the [Penn Treebank](https://catalog.ldc.upenn.edu/LDC99T42) and the [Penn Discourse Treebank](https://www.cis.upenn.edu/~pdtb/).
+* [Penn Natural Language Processing, University of Pennsylvania](https://nlp.cis.upenn.edu/) - famous for creating the [Penn Treebank](https://catalog.ldc.upenn.edu/LDC99T42) and the [Penn Discourse Treebank](https://catalog.ldc.upenn.edu/LDC2019T05).
 * [The Stanford Nautral Language Processing Group](https://nlp.stanford.edu/)- One of the top NLP research labs in the world, notable for creating [Stanford CoreNLP](https://nlp.stanford.edu/software/corenlp.shtml) and their [coreference resolution system](https://nlp.stanford.edu/software/dcoref.shtml)
 
 
@@ -567,7 +567,7 @@ LLM-era:
 [Back to Top](#contents)
 
 - [OpenIE 6](https://github.com/dair-iitd/openie6) - schema-free open information extraction.
-- [Template-Based Information Extraction without the Templates](https://www.usna.edu/Users/cs/nchamber/pubs/acl2011-chambers-templates.pdf)
+- [Template-Based Information Extraction without the Templates](https://aclanthology.org/P11-1098/)
 - [Privee: An Architecture for Automatically Analyzing Web Privacy Policies](https://www.sebastianzimmeck.de/zimmeckAndBellovin2014Privee.pdf)
 - [REBEL](https://github.com/Babelscape/rebel) - end-to-end relation extraction.
 - [DocRED](https://github.com/thunlp/DocRED) - document-level relation extraction benchmark.
@@ -884,7 +884,7 @@ Resources organized by human language. Click a section to expand.
 - [jsastem](https://github.com/ejtaal/jsastem) - JavaScript Arabic stemmer.
 - [PyArabic](https://pypi.org/project/PyArabic/) - Python library for Arabic.
 - [RFTokenizer](https://github.com/amir-zeldes/RFTokenizer) - trainable segmenter for Arabic, Hebrew, and Coptic.
-- [Farasa](https://farasa.qcri.org/) - QCRI segmentation, POS tagging, and NER for Arabic.
+- [Farasa](https://alt.qcri.org/farasa/) - QCRI segmentation, POS tagging, and NER for Arabic.
 
 ### Models and Embeddings
 
@@ -1005,7 +1005,7 @@ Resources organized by human language. Click a section to expand.
 
 ### Data, Corpora and Treebanks
 
-- [Hindi Dependency Treebank](https://ltrc.iiit.ac.in/treebank_H2014/) - A multi-representational multi-layered treebank for Hindi and Urdu
+- [Hindi Dependency Treebank](https://web.archive.org/web/20260720133730/http://ltrc.iiit.ac.in/treebank_H2014/) - A multi-representational multi-layered treebank for Hindi and Urdu
 - [Universal Dependencies Treebank in Hindi](https://universaldependencies.org/treebanks/hi_hdtb/index.html)
   - [Parallel Universal Dependencies Treebank in Hindi](http://universaldependencies.org/treebanks/hi_pud/index.html) - A smaller part of the above-mentioned treebank.
 - [ISI FIRE Stopwords List (Hindi and Bangla)](https://www.isical.ac.in/~fire/data/)
@@ -1077,8 +1077,8 @@ Resources organized by human language. Click a section to expand.
 
 ### Datasets
 
-- Kompas and Tempo collections at [ILPS](http://ilps.science.uva.nl/resources/bahasa/)
-- [PANL10N for PoS tagging](http://www.panl10n.net/english/outputs/Indonesia/UI/0802/UI-1M-tagged.zip): 39K sentences and 900K word tokens
+- Kompas and Tempo collections at [ILPS](https://web.archive.org/web/20201030140022/https://ilps.science.uva.nl/resources/bahasa/)
+- [PANL10N for PoS tagging](https://web.archive.org/web/20150105025643/http://www.panl10n.net/english/outputs/Indonesia/UI/0802/UI-1M-tagged.zip): 39K sentences and 900K word tokens
 - [IDN for PoS tagging](https://github.com/famrashel/idn-tagged-corpus): 10K sentences and 250K word tokens.
 - [Indonesian Treebank](https://github.com/famrashel/idn-treebank) and [Universal Dependencies-Indonesian](https://github.com/UniversalDependencies/UD_Indonesian-GSD)
 - [IndoSum](https://github.com/kata-ai/indosum) - text summarization and classification.
@@ -1121,7 +1121,7 @@ Resources organized by human language. Click a section to expand.
 
 ### Datasets
 
-- [KAIST Corpus](http://semanticweb.kaist.ac.kr/home/index.php/KAIST_Corpus) - corpus from the Korea Advanced Institute of Science and Technology in Korean.
+- [KAIST Corpus](https://web.archive.org/web/20230608013551/http://semanticweb.kaist.ac.kr/home/index.php/KAIST_Corpus) - corpus from the Korea Advanced Institute of Science and Technology in Korean.
 - [Naver Sentiment Movie Corpus in Korean](https://github.com/e9t/nsmc/)
 - [Chosun Ilbo archive](http://srchdb1.chosun.com/pdf/i_archive/) - dataset in Korean from a major South Korean newspaper.
 - [Chat data](https://github.com/songys/Chatbot_data) - chatbot data in Korean.
@@ -1344,7 +1344,7 @@ Resources organized by human language. Click a section to expand.
 - [BKTreeBank](https://arxiv.org/pdf/1710.05519.pdf) - Vietnamese dependency treebank.
 - [UD_Vietnamese](https://github.com/UniversalDependencies/UD_Vietnamese-VTB) - Vietnamese Universal Dependency Treebank.
 - [VIVOS](https://ailab.hcmus.edu.vn/vivos/) - free Vietnamese speech corpus, 15 hours of recorded speech (HCMUS AILab).
-- [VNTQcorpus(big).txt](http://viet.jnlp.org/download-du-lieu-tu-vung-corpus) - 1.75M news sentences.
+- [VNTQcorpus(big).txt](https://web.archive.org/web/20230605162933/http://viet.jnlp.org/download-du-lieu-tu-vung-corpus) - 1.75M news sentences.
 - [ViText2SQL](https://github.com/VinAIResearch/ViText2SQL) - Vietnamese Text-to-SQL semantic parsing dataset (EMNLP-2020 Findings).
 - [EVB Corpus](https://github.com/qhungngo/EVBCorpus) - 20M words across 15 bilingual books, 100 parallel English-Vietnamese texts, 250 parallel law texts, 5K news articles, and 2K film subtitles.
 
