@@ -730,6 +730,7 @@ Long-context evaluation:
 - [LongBench](https://github.com/THUDM/LongBench) - bilingual long-context benchmark across NLP tasks.
 - [LongBench v2](https://arxiv.org/abs/2412.15204) (2025) - 503 expert-crafted multiple-choice questions spanning 8K-2M-word contexts with deep multi-hop reasoning; humans score 53.7% under time pressure.
 - [U-NIAH](https://arxiv.org/abs/2503.00353) (2025) - extends needle-in-haystack with multi-needle and nested configurations; shows RAG mitigates lost-in-the-middle for smaller LLMs but degrades reasoning models.
+- [Expert Data for AI: Models and benchmarks](https://expertdataforai.com/models-and-benchmarks/) - what the papers and model cards of benchmarks and model releases state about the people who wrote, rated or tested their human data (headcount, pay, vendor), with sources.
 
 ### Reasoning and Test-Time Compute
 
