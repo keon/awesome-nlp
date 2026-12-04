@@ -620,6 +620,7 @@ Dataset hubs and lists:
 - [HuggingFace Datasets Hub](https://huggingface.co/datasets) - the central index for modern NLP datasets, with versioned, streamable loaders.
 - [nlp-datasets](https://github.com/niderhoff/nlp-datasets) - large collection of NLP datasets.
 - [gensim-data](https://github.com/RaRe-Technologies/gensim-data) - data repository for pretrained NLP models and NLP corpora.
+- [Present of AI Timeline Dataset](https://github.com/techa-ai/ai-timeline-dataset) - Open CC BY 4.0 dataset of 5,200+ dated, source-linked AI industry news articles and event summaries across 1,360+ publishers.
 
 Pretraining-scale corpora (open):
 
