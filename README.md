@@ -637,6 +637,7 @@ Task and instruction datasets:
 - [Universal Dependencies](https://universaldependencies.org/) - cross-linguistically consistent treebank annotation, 100+ languages.
 - [Tülu 3 SFT Mixture](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) (2024) - open instruction-tuning data behind Tülu 3.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) - tiny NLP multi-lingual QA datasets and library to generate your own synthetic copies.
+- [PlainTextWikipedia](https://huggingface.co/collections/ffatty/plaintextwikipedia-multilingual-wikipedia-corpora-6b15405a35f8a6a66b46e51f) - Plain-text Wikipedia corpora for 200+ languages: one article-level Parquet dataset per language with lexical features, on Hugging Face, Kaggle, and Zenodo (DOI-archived, CC BY-SA).
 
 ## Multilingual NLP Frameworks
 
