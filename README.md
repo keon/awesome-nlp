@@ -347,6 +347,8 @@ NLP as API with higher level functionality such as NER, Topic tagging and so on 
 - [NLP Cloud](https://nlpcloud.io) - SpaCy NLP models (custom and pre-trained ones) served through a RESTful API for named entity recognition (NER), POS tagging, and more.
 - [Cloudmersive](https://cloudmersive.com/nlp-api) - Unified and free NLP APIs that perform actions such as speech tagging, text rephrasing, language translation/detection, and sentence parsing
 
+* [open-agentic-costguard](https://github.com/xgbtxy/open-agentic-costguard) - Open-source token/cost guardrail and MCP server for LLM agent pipelines with pre-flight token estimation and budget caps.
+
 ### Annotation Tools
 
 - [GATE](https://gate.ac.uk/overview.html) - General Architecture and Text Engineering is 15+ years old, free and open source
