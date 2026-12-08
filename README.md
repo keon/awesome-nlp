@@ -800,6 +800,7 @@ A trend-defining direction in 2024-2026: models that produce explicit reasoning 
 - [Transcoders Beat Sparse Autoencoders for Interpretability](https://arxiv.org/abs/2501.18823) (2025) - shows transcoders (reconstructing layer outputs from inputs) yield more interpretable features than SAEs; introduces skip transcoders.
 - [Survey on Sparse Autoencoders for LLM Interpretability](https://arxiv.org/abs/2503.05613) (EMNLP 2025) - reference survey of SAE architectures, training strategies, feature explanation, and evaluation.
 - [Finding Highly Interpretable Prompt-Specific Circuits](https://arxiv.org/abs/2602.13483) (2026) - identifies circuits at the per-prompt level (rather than per-task); reveals mechanism clustering by prompt family.
+- [Extracting Lexical Features from Dialects via Interpretable Dialect Classifiers](https://aclanthology.org/2024.naacl-short.5/) (NAACL 2024) - extracts distinguishing lexical features across Mandarin, Italian, and Low Saxon dialects using post-hoc and intrinsic interpretability methods without human experts.
 
 ### Efficient and Small Language Models
 
