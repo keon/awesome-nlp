@@ -514,6 +514,7 @@ Statistical and foundational neural:
 - [Attention Is All You Need](https://arxiv.org/abs/1706.03762) - transformer; reset the field.
 - [Marian NMT](https://github.com/marian-nmt/marian) - efficient C++ NMT framework.
 - [Fairseq](https://github.com/facebookresearch/fairseq) - PyTorch sequence modeling toolkit.
+- [Noisy Parallel Data Alignment](https://aclanthology.org/2023.findings-eacl.111/) (EACL 2023 Findings) - extends awesome-align with OCR noise simulation and structural biasing for word alignment in noisy low-resource and endangered-language parallel corpora.
 
 Massively multilingual:
 
