@@ -1148,6 +1148,7 @@ Resources organized by human language. Click a section to expand.
 - [Perstem](https://github.com/jonsafari/perstem) - Persian stemmer, morphological analyzer, and partial POS tagger.
 - [ParsiAnalyzer](https://github.com/NarimanN2/ParsiAnalyzer) - Persian analyzer for Elasticsearch.
 - [virastar](https://github.com/aziz/virastar) - Persian text cleaning.
+- [Rishe](https://github.com/MahdiAlikhah/rishe) - Fast Persian NLP and morphology library in Rust with Python bindings
 
 ### Models
 
