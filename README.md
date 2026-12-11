@@ -95,6 +95,7 @@ Where to follow current NLP research:
 * [ACL Rolling Review](https://aclrollingreview.org/) - the rolling review process feeding ACL-affiliated venues.
 * [The Gradient](https://thegradient.pub/) - long-form essays on ML and NLP research.
 * [Visual NLP Paper Summaries](https://amitness.com/categories/#nlp) - illustrated summaries of recent papers.
+* [Paper Notes](https://en.papernotes.org/) - structured reading notes covering thousands of top-tier NLP and AI conference papers across ACL, EMNLP, NeurIPS, ICLR, ICML, and more ([GitHub](https://github.com/zhaoyang97/Paper-Notes)).
 
 ### Historical highlights
 
