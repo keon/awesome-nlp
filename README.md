@@ -1039,6 +1039,7 @@ Resources organized by human language. Click a section to expand.
 - [SivaReddy's Dependency Parser (Python3 port)](https://github.com/CalmDownKarm/sivareddydependencyparser) - dependency parsing and POS tagging for Kannada, Hindi, and Telugu.
 - [iNLTK](https://github.com/goru001/inltk) - NLP toolkit for Indic languages on PyTorch/Fastai.
 - [AI4Bharat IndicNLP Suite](https://ai4bharat.iitm.ac.in/) - tools, datasets, and models across 22 Indic languages.
+- [Lipi](https://github.com/A35-777/lipi) - offline language identification and word-span code-mixing library for 22 scheduled Indian languages (native and Romanized scripts) and English, with Python and JS/TS SDKs.
 
 ### Models and Embeddings
 
