@@ -477,6 +477,7 @@ LLM-based:
 - [SST / IMDB / AG News with DeBERTa-v3](https://arxiv.org/abs/2111.09543) - current encoder-fine-tuning baseline.
 - [PySS3](https://github.com/sergioburdisso/pyss3) - white-box, interpretable text classifier.
 - [LLMs as Annotators](https://arxiv.org/abs/2305.13734) - using LLMs for text classification labeling, with caveats.
+- [autofit2](https://github.com/neospe/autofit2) - few-shot text classification with shortcut-word detection and bias evaluation in 50 languages.
 
 ### Topic Modeling
 
