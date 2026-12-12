@@ -477,6 +477,7 @@ LLM-based:
 - [SST / IMDB / AG News with DeBERTa-v3](https://arxiv.org/abs/2111.09543) - current encoder-fine-tuning baseline.
 - [PySS3](https://github.com/sergioburdisso/pyss3) - white-box, interpretable text classifier.
 - [LLMs as Annotators](https://arxiv.org/abs/2305.13734) - using LLMs for text classification labeling, with caveats.
+- [DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator) - zero-shot yes/no and pick-one text classification from a plain-English question, offline on CPU, as a library for Python, Java, JavaScript, C#, C, Rust and Go.
 
 ### Topic Modeling
 
