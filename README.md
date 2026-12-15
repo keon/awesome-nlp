@@ -23,6 +23,7 @@ This list covers natural language processing — linguistic analysis, multilingu
   * [Python](#python)
   * [C++](#c++)
   * [Java](#java)
+  * [C#](#csharp)
   * [Kotlin](#kotlin)
   * [Scala](#scala)
   * [R](#R)
@@ -271,6 +272,9 @@ Material can be found [here](https://github.com/aws-samples/aws-machine-learning
   - [CogcompNLP](https://github.com/CogComp/cogcomp-nlp) - Core libraries developed in the U of Illinois' Cognitive Computation Group.
   - [MALLET](http://mallet.cs.umass.edu/) - MAchine Learning for LanguagE Toolkit - package for statistical natural language processing, document classification, clustering, topic modeling, information extraction, and other machine learning applications to text.
   - [RDRPOSTagger](https://github.com/datquocnguyen/RDRPOSTagger) - A robust POS tagging toolkit available (in both Java & Python) together with pre-trained models for 40+ languages.
+
+- <a id="csharp">**C#** - C# / .NET NLP Libraries</a> | [Back to Top](#contents)
+  - [OneNLP](https://recursiveai.org/onenlp/) - Natural language processing for .NET in pure C#: Hugging Face-exact tokenizers, sentence splitting, tags, lemmas, parses and entities, language ID for 75 languages, classification and sentence embeddings, with no native code and nothing downloaded at runtime.
 
 - <a id="kotlin">**Kotlin** - Kotlin NLP Libraries</a> | [Back to Top](#contents)
   - [Lingua](https://github.com/pemistahl/lingua/) A language detection library for Kotlin and Java, suitable for long and short text alike
