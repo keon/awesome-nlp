@@ -637,6 +637,7 @@ Task and instruction datasets:
 - [Universal Dependencies](https://universaldependencies.org/) - cross-linguistically consistent treebank annotation, 100+ languages.
 - [Tülu 3 SFT Mixture](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) (2024) - open instruction-tuning data behind Tülu 3.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) - tiny NLP multi-lingual QA datasets and library to generate your own synthetic copies.
+- [ENABLE2K Word Chain Graph](https://github.com/soler-yang/enable2k-word-chain-graph) - zero-dependency 79,648-word (4-8 letter) ENABLE2K lexical edit-distance graph, BFS solver, and CC0 Doublets puzzle dataset (live interactive explorer on [Get Word Ladder](https://getwordladder.com/word-chain)).
 
 ## Multilingual NLP Frameworks
 
