@@ -900,6 +900,7 @@ Resources organized by human language. Click a section to expand.
 - [LABR](https://github.com/mohamedadaly/labr) - large Arabic book reviews dataset.
 - [Arabic Stopwords](https://github.com/mohataher/arabic-stop-words) - aggregated Arabic stopwords.
 - [ArabicMMLU](https://huggingface.co/datasets/MBZUAI/ArabicMMLU) (2024) - Arabic MMLU benchmark.
+- [Saudi Arabia AI Statistics 2026](https://doi.org/10.5281/zenodo.25190857) - Open dataset (CC BY 4.0) of Saudi AI indicators compiled from official sources (SDAIA, GASTAT, Ministry of Commerce), presented in Arabic and English. CSV + documentation on GitHub: saudiwe/saudi-arabia-ai-statistics-2026.
 
 </details>
 
