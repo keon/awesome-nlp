@@ -637,6 +637,7 @@ Task and instruction datasets:
 - [Universal Dependencies](https://universaldependencies.org/) - cross-linguistically consistent treebank annotation, 100+ languages.
 - [Tülu 3 SFT Mixture](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) (2024) - open instruction-tuning data behind Tülu 3.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) - tiny NLP multi-lingual QA datasets and library to generate your own synthetic copies.
+- [Ngraax Old Chinese Dataset](https://github.com/JykGuum/Ngraax-Old-Chinese) - Open-source Old Chinese (Western to Eastern Zhou) phonological and lexical dataset with 5,426 characters, 6,709 audited readings, 3,615 classical words, and typological benchmarks (Zenodo DOI: 10.5281/zenodo.25197275).
 
 ## Multilingual NLP Frameworks
 
