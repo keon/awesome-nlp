@@ -438,6 +438,7 @@ Foundational and neural:
 - [Neural Architectures for NER (Lample et al.)](https://arxiv.org/abs/1603.01360) - BiLSTM-CRF, the long-time go-to NER architecture.
 - [Flair](https://github.com/flairNLP/flair) - contextual string embeddings, strong NER across languages.
 - [spaCy NER](https://spacy.io/usage/linguistic-features#named-entities) - production-ready.
+- [repostal](https://github.com/brightertiger/repostal) - multilingual address parser (token labelling into house number, road, city, postcode, ...) with a small transformer on CPU via ONNX Runtime; pip and npm install.
 
 Open and instruction-following IE:
 
@@ -451,7 +452,6 @@ LLM-based:
 - [GPT-NER](https://arxiv.org/abs/2304.10428) - LLMs for named entity recognition.
 - [Can LLMs Replace Sentence-Level NER?](https://arxiv.org/abs/2402.10573) (2024) - cost-quality tradeoffs.
 - [Generative NER in the Era of LLMs](https://arxiv.org/abs/2601.17898) (2026) - eight open LLMs across four NER benchmarks; PEFT with structured outputs matches encoder-based NER.
-- [repostal](https://github.com/brightertiger/repostal) - multilingual address parser (token labelling into house number, road, city, postcode, ...) with a small transformer on CPU via ONNX Runtime; pip and npm install.
 
 ### Coreference Resolution
 
