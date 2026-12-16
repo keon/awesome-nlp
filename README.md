@@ -885,6 +885,7 @@ Resources organized by human language. Click a section to expand.
 - [PyArabic](https://pypi.org/project/PyArabic/) - Python library for Arabic.
 - [RFTokenizer](https://github.com/amir-zeldes/RFTokenizer) - trainable segmenter for Arabic, Hebrew, and Coptic.
 - [Farasa](https://alt.qcri.org/farasa/) - QCRI segmentation, POS tagging, and NER for Arabic.
+- [Takhrij Core](https://github.com/codercor/takhrij) - Offline Rust library for Uthmani Arabic diacritic normalization, cross-lingual consonantal-skeleton phonetic alignment (Arabic/Turkish/English), Turkish morphological lookup, and deterministic textual factuality verification over 21,218 classical records.
 
 ### Models and Embeddings
 
