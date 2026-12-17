@@ -23,6 +23,7 @@ This list covers natural language processing — linguistic analysis, multilingu
   * [Python](#python)
   * [C++](#c++)
   * [Java](#java)
+  * [C#](#csharp)
   * [Kotlin](#kotlin)
   * [Scala](#scala)
   * [R](#R)
@@ -255,6 +256,9 @@ Material can be found [here](https://github.com/aws-samples/aws-machine-learning
   - [MALLET](http://mallet.cs.umass.edu/) - MAchine Learning for LanguagE Toolkit - package for statistical natural language processing, document classification, clustering, topic modeling, information extraction, and other machine learning applications to text.
   - [RDRPOSTagger](https://github.com/datquocnguyen/RDRPOSTagger) - A robust POS tagging toolkit available (in both Java & Python) together with pre-trained models for 40+ languages.
 
+- <a id="csharp">**C#** - C# / .NET NLP Libraries</a> | [Back to Top](#contents)
+  - [OneNLP](https://github.com/recursive-ai-oss/onenlp-csharp) - C# library for tokenization, part-of-speech tagging, parsing, named entity recognition, language identification, and sentence embeddings.
+
 - <a id="kotlin">**Kotlin** - Kotlin NLP Libraries</a> | [Back to Top](#contents)
   - [Lingua](https://github.com/pemistahl/lingua/) A language detection library for Kotlin and Java, suitable for long and short text alike
   - [Kotidgy](https://github.com/meiblorn/kotidgy) — an index-based text data generator written in Kotlin
@@ -293,6 +297,7 @@ Material can be found [here](https://github.com/aws-samples/aws-machine-learning
 - <a id="ruby">**Ruby**</a> | [Back to Top](#contents)
   - Kevin Dias's [A collection of Natural Language Processing (NLP) Ruby libraries, tools and software](https://github.com/diasks2/ruby-nlp)
   - [Practical Natural Language Processing done in Ruby](https://github.com/arbox/nlp-with-ruby)
+  - [classifier](https://github.com/cardmagic/classifier) - Text classification in Ruby: Naive Bayes, LSI, k-Nearest Neighbors, Logistic Regression, and TF-IDF, plus a CLI and a pretrained model registry.
 
 - <a id="rust">**Rust**</a> | [Back to Top](#contents)
   - [whatlang](https://github.com/greyblake/whatlang-rs) — Natural language recognition library based on trigrams
@@ -351,7 +356,7 @@ NLP as API with higher level functionality such as NER, Topic tagging and so on 
 - [Datasaur](https://datasaur.ai/) support various NLP tasks for individual or teams, freemium based
 - [Konfuzio](https://konfuzio.com/en/) - team-first hosted and on-prem text, image and PDF annotation tool powered by active learning, freemium based, costs $
 - [UBIAI](https://ubiai.tools/) - Easy-to-use text annotation tool for teams with most comprehensive auto-annotation features. Supports NER, relations and document classification as well as OCR annotation for invoice labeling, costs $
-- [Shoonya](https://github.com/AI4Bharat/Shoonya-Backend) - Shoonya is free and open source data annotation platform with wide varities of organization and workspace level management system. Shoonya is data agnostic, can be used by teams to annotate data with various level of verification stages at scale.
+- [Shoonya](https://github.com/AI4Bharat/Shoonya-Backend) - Shoonya is free and open source data annotation platform with wide varieties of organization and workspace level management system. Shoonya is data agnostic, can be used by teams to annotate data with various level of verification stages at scale.
 - [Annotation Lab](https://www.johnsnowlabs.com/annotation-lab/) - Free End-to-End No-Code platform for text annotation and DL model training/tuning. Out-of-the-box support for Named Entity Recognition, Classification, Relation extraction and Assertion Status Spark NLP models. Unlimited support for users, teams, projects, documents. Not FOSS. 
 - [FLAT](https://github.com/proycon/flat) - FLAT is a web-based linguistic annotation environment based around the [FoLiA format](http://proycon.github.io/folia), a rich XML-based format for linguistic annotation. Free and open source.
 - [Argilla](https://github.com/argilla-io/argilla) - open-source platform for collecting human feedback, building NLP and LLM datasets, and curating preference data.
@@ -426,6 +431,7 @@ Foundational and neural:
 - [Neural Architectures for NER (Lample et al.)](https://arxiv.org/abs/1603.01360) - BiLSTM-CRF, the long-time go-to NER architecture.
 - [Flair](https://github.com/flairNLP/flair) - contextual string embeddings, strong NER across languages.
 - [spaCy NER](https://spacy.io/usage/linguistic-features#named-entities) - production-ready.
+- [repostal](https://github.com/brightertiger/repostal) - multilingual address parser (token labelling into house number, road, city, postcode, ...) with a small transformer on CPU via ONNX Runtime; pip and npm install.
 
 Open and instruction-following IE:
 
@@ -504,6 +510,7 @@ Statistical and foundational neural:
 - [Attention Is All You Need](https://arxiv.org/abs/1706.03762) - transformer; reset the field.
 - [Marian NMT](https://github.com/marian-nmt/marian) - efficient C++ NMT framework.
 - [Fairseq](https://github.com/facebookresearch/fairseq) *(archived)* - original PyTorch sequence modeling toolkit for reproducing earlier WMT and sequence-to-sequence experiments.
+- [Noisy Parallel Data Alignment](https://aclanthology.org/2023.findings-eacl.111/) (EACL 2023 Findings) - extends awesome-align with OCR noise simulation and structural biasing for word alignment in noisy low-resource and endangered-language parallel corpora.
 
 Massively multilingual:
 
@@ -620,12 +627,17 @@ Pretraining-scale corpora (open):
 - [Common Corpus](https://huggingface.co/datasets/PleIAs/common_corpus) (2024) - 2T-token open-license multilingual corpus.
 - [FineWeb2](https://arxiv.org/abs/2506.20920) (2025) - multilingual web corpus covering 1,000+ languages, with language-adaptive filtering, deduplication, and data balancing; [dataset](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) and [code](https://github.com/huggingface/fineweb-2).
 - [Global Law](https://github.com/lexifina/global-law) - legislation of 208 jurisdictions (714 corpora) in their original languages, each act a folder with one file per provision and every version a git commit dated the day it took effect; index and tools CC0.
+- [PlainTextWikipedia](https://huggingface.co/collections/ffatty/plaintextwikipedia-multilingual-wikipedia-corpora-6b15405a35f8a6a66b46e51f) - Plain-text Wikipedia corpora covering more than 200 languages, with article-level data and lexical features available for selected editions.
 
 Task and instruction datasets:
 
 - [Universal Dependencies](https://universaldependencies.org/) - cross-linguistically consistent treebank annotation, 100+ languages.
 - [Tülu 3 SFT Mixture](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) (2024) - open instruction-tuning data behind Tülu 3.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) - tiny NLP multi-lingual QA datasets and library to generate your own synthetic copies.
+
+Lexical resources:
+
+- [Linguabase](https://huggingface.co/datasets/linguabase/linguabase) - English words and phrases with model-estimated familiarity scores and model-ranked associations by sense, plus antonyms and word families (CC0).
 
 ## Multilingual NLP Frameworks
 
@@ -870,7 +882,7 @@ Resources organized by human language. Click a section to expand.
 - [jsastem](https://github.com/ejtaal/jsastem) - JavaScript Arabic stemmer.
 - [PyArabic](https://pypi.org/project/PyArabic/) - Python library for Arabic.
 - [RFTokenizer](https://github.com/amir-zeldes/RFTokenizer) - trainable segmenter for Arabic, Hebrew, and Coptic.
-- [Farasa](https://farasa.qcri.org/) - QCRI segmentation, POS tagging, and NER for Arabic.
+- [Farasa](https://alt.qcri.org/farasa/) - QCRI segmentation, POS tagging, and NER for Arabic.
 
 ### Models and Embeddings
 
@@ -994,12 +1006,12 @@ Historical toolkit:
 
 ### Data, Corpora and Treebanks
 
-- [Hindi and Urdu Treebanks](https://verbs.colorado.edu/hindiurdu/) - project materials and annotation guidelines for multilayer Hindi and Urdu treebanks.
+- [Hindi and Urdu Treebanks](https://verbs.colorado.edu/hindiurdu/) - project materials and annotation guidelines for multilayer Hindi and Urdu treebanks ([archived project page](https://web.archive.org/web/20260720133730/http://ltrc.iiit.ac.in/treebank_H2014/)).
 - [Universal Dependencies Treebank in Hindi](https://universaldependencies.org/treebanks/hi_hdtb/index.html)
   - [Parallel Universal Dependencies Treebank in Hindi](http://universaldependencies.org/treebanks/hi_pud/index.html) - A smaller part of the above-mentioned treebank.
 - [ISI FIRE Stopwords List (Hindi and Bangla)](https://www.isical.ac.in/~fire/data/)
 - [Peter Graham's Stopwords List](https://github.com/6/stopwords-json)
-- [Indian Language POS-Tagged Corpus](https://www.nltk.org/api/nltk.corpus.reader.indian.html) - 60,000 POS-tagged words across Bangla, Hindi, Marathi, and Telugu.
+- [Indian Language POS-Tagged Corpus](https://www.nltk.org/api/nltk.corpus.reader.indian.html) - POS-tagged text in Bangla, Hindi, Marathi, and Telugu. Install with `nltk.download("indian")`.
 - [Hindi Movie Reviews Dataset](https://github.com/goru001/nlp-for-hindi) ~1k Samples, 3 polarity classes
 - [BBC News Hindi Dataset](https://github.com/NirantK/hindi2vec/releases/tag/bbc-hindi-v0.1) 4.3k Samples, 14 classes
 - [IIT Patna Hindi ABSA Dataset](https://github.com/pnisarg/ABSA) 5.4k Samples, 12 Domains, 4k aspect terms, aspect and sentence level polarity in 4 classes
@@ -1014,7 +1026,7 @@ Historical toolkit:
 
 ### Language Models and Word Embeddings
 
-- [Hindi2Vec](https://nirantk.com/hindi2vec/) and [nlp-for-hindi](https://github.com/goru001/nlp-for-hindi) ULMFIT style languge model
+- [Hindi2Vec](https://nirantk.com/hindi2vec/) and [nlp-for-hindi](https://github.com/goru001/nlp-for-hindi) ULMFIT style language model
 - [IIT Patna Bilingual Word Embeddings Hi-En](https://www.iitp.ac.in/~ai-nlp-ml/resources.html)
 - [Fasttext word embeddings in a whole bunch of languages, trained on Common Crawl](https://fasttext.cc/docs/en/crawl-vectors.html)
 - [Hindi and Bengali Word2Vec](https://github.com/Kyubyong/wordvectors)
@@ -1066,8 +1078,8 @@ Historical toolkit:
 
 ### Datasets
 
-- Kompas and Tempo collections at [ILPS](http://ilps.science.uva.nl/resources/bahasa/)
-- [PANL10N for PoS tagging](http://www.panl10n.net/english/outputs/Indonesia/UI/0802/UI-1M-tagged.zip): 39K sentences and 900K word tokens
+- Kompas and Tempo collections at [ILPS](https://web.archive.org/web/20201030140022/https://ilps.science.uva.nl/resources/bahasa/)
+- [PANL10N for PoS tagging](https://web.archive.org/web/20150105025643/http://www.panl10n.net/english/outputs/Indonesia/UI/0802/UI-1M-tagged.zip): 39K sentences and 900K word tokens
 - [IDN for PoS tagging](https://github.com/famrashel/idn-tagged-corpus): 10K sentences and 250K word tokens.
 - [Indonesian Treebank](https://github.com/famrashel/idn-treebank) and [Universal Dependencies-Indonesian](https://github.com/UniversalDependencies/UD_Indonesian-GSD)
 - [IndoSum](https://github.com/kata-ai/indosum) - text summarization and classification.
@@ -1110,7 +1122,7 @@ Historical toolkit:
 
 ### Datasets
 
-- [KAIST Corpus](http://semanticweb.kaist.ac.kr/home/index.php/KAIST_Corpus) - corpus from the Korea Advanced Institute of Science and Technology in Korean.
+- [KAIST Corpus](https://web.archive.org/web/20230608013551/http://semanticweb.kaist.ac.kr/home/index.php/KAIST_Corpus) - corpus from the Korea Advanced Institute of Science and Technology in Korean.
 - [Naver Sentiment Movie Corpus in Korean](https://github.com/e9t/nsmc/)
 - [Chosun Ilbo archive](http://srchdb1.chosun.com/pdf/i_archive/) - dataset in Korean from a major South Korean newspaper.
 - [Chat data](https://github.com/songys/Chatbot_data) - chatbot data in Korean.
@@ -1133,7 +1145,7 @@ Historical toolkit:
 
 - [Hazm](https://github.com/roshan-research/hazm) - Persian NLP toolkit.
 - [Parsivar](https://github.com/ICTRC/Parsivar) - Persian language processing toolkit.
-- [Perke](https://github.com/AlirezaTheH/perke) - Persian keyphrase extraction.
+- [Perke](https://github.com/alirezatheh/perke) - Unsupervised graph-based Persian keyphrase extraction (TextRank, SingleRank, TopicRank, PositionRank, MultipartiteRank), CLI, and native Persian RTL visualizations.
 - [Perstem](https://github.com/jonsafari/perstem) - Persian stemmer, morphological analyzer, and partial POS tagger.
 - [ParsiAnalyzer](https://github.com/NarimanN2/ParsiAnalyzer) - Persian analyzer for Elasticsearch.
 
@@ -1336,7 +1348,7 @@ Historical tooling:
 - [BKTreeBank](https://arxiv.org/pdf/1710.05519.pdf) - Vietnamese dependency treebank.
 - [UD_Vietnamese](https://github.com/UniversalDependencies/UD_Vietnamese-VTB) - Vietnamese Universal Dependency Treebank.
 - [VIVOS](https://zenodo.org/records/7068130) - free Vietnamese speech corpus, 15 hours of recorded speech (HCMUS AILab).
-- [VNTQcorpus(big).txt](http://viet.jnlp.org/download-du-lieu-tu-vung-corpus) - 1.75M news sentences.
+- [VNTQcorpus(big).txt](https://web.archive.org/web/20230605162933/http://viet.jnlp.org/download-du-lieu-tu-vung-corpus) - 1.75M news sentences.
 - [ViText2SQL](https://github.com/VinAIResearch/ViText2SQL) - Vietnamese Text-to-SQL semantic parsing dataset (EMNLP-2020 Findings).
 - [EVB Corpus](https://github.com/qhungngo/EVBCorpus) - 20M words across 15 bilingual books, 100 parallel English-Vietnamese texts, 250 parallel law texts, 5K news articles, and 2K film subtitles.
 
