@@ -1144,7 +1144,7 @@ Resources organized by human language. Click a section to expand.
 
 - [Hazm](https://github.com/roshan-research/hazm) - Persian NLP toolkit.
 - [Parsivar](https://github.com/ICTRC/Parsivar) - Persian language processing toolkit.
-- [Perke](https://github.com/AlirezaTheH/perke) - Persian keyphrase extraction.
+- [Perke](https://github.com/alirezatheh/perke) - Unsupervised graph-based Persian keyphrase extraction (TextRank, SingleRank, TopicRank, PositionRank, MultipartiteRank), CLI, and native Persian RTL visualizations.
 - [Perstem](https://github.com/jonsafari/perstem) - Persian stemmer, morphological analyzer, and partial POS tagger.
 - [ParsiAnalyzer](https://github.com/NarimanN2/ParsiAnalyzer) - Persian analyzer for Elasticsearch.
 - [virastar](https://github.com/aziz/virastar) - Persian text cleaning.
