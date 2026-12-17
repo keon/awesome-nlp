@@ -1107,6 +1107,7 @@ Resources organized by human language. Click a section to expand.
 - [kss](https://github.com/hyunwoongko/kss) - Korean sentence splitter.
 - [Kiwi](https://github.com/bab2min/Kiwi) - fast Korean morphological analyzer.
 - [Garu](https://github.com/ongjin/garu) - browser-native Korean morphological analyzer running fully client-side via WebAssembly (1MB model, offline, MIT).
+- [korean-romanize](https://korean-romanize.pages.dev/home) - free web API and MCP server that romanizes Hangul with the Revised Romanization of Korean (2000); no sign-up or key.
 
 ### Models and Embeddings
 
