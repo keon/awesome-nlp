@@ -274,7 +274,7 @@ Material can be found [here](https://github.com/aws-samples/aws-machine-learning
   - [RDRPOSTagger](https://github.com/datquocnguyen/RDRPOSTagger) - A robust POS tagging toolkit available (in both Java & Python) together with pre-trained models for 40+ languages.
 
 - <a id="csharp">**C#** - C# / .NET NLP Libraries</a> | [Back to Top](#contents)
-  - [OneNLP](https://recursiveai.org/onenlp/) - Natural language processing for .NET in pure C#: Hugging Face-exact tokenizers, sentence splitting, tags, lemmas, parses and entities, language ID for 75 languages, classification and sentence embeddings, with no native code and nothing downloaded at runtime.
+  - [OneNLP](https://github.com/recursive-ai-oss/onenlp-csharp) - C# library for tokenization, part-of-speech tagging, parsing, named entity recognition, language identification, and sentence embeddings.
 
 - <a id="kotlin">**Kotlin** - Kotlin NLP Libraries</a> | [Back to Top](#contents)
   - [Lingua](https://github.com/pemistahl/lingua/) A language detection library for Kotlin and Java, suitable for long and short text alike
