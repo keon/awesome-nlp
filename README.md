@@ -631,13 +631,13 @@ Pretraining-scale corpora (open):
 - [Common Corpus](https://huggingface.co/datasets/PleIAs/common_corpus) (2024) - 2T-token open-license multilingual corpus.
 - [FineWeb2](https://arxiv.org/abs/2506.20920) (2025) - multilingual web corpus covering 1,000+ languages, with language-adaptive filtering, deduplication, and data balancing; [dataset](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) and [code](https://github.com/huggingface/fineweb-2).
 - [Global Law](https://github.com/lexifina/global-law) - legislation of 208 jurisdictions (714 corpora) in their original languages, each act a folder with one file per provision and every version a git commit dated the day it took effect; index and tools CC0.
+- [PlainTextWikipedia](https://huggingface.co/collections/ffatty/plaintextwikipedia-multilingual-wikipedia-corpora-6b15405a35f8a6a66b46e51f) - Plain-text Wikipedia corpora covering more than 200 languages, with article-level data and lexical features available for selected editions.
 
 Task and instruction datasets:
 
 - [Universal Dependencies](https://universaldependencies.org/) - cross-linguistically consistent treebank annotation, 100+ languages.
 - [Tülu 3 SFT Mixture](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) (2024) - open instruction-tuning data behind Tülu 3.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) - tiny NLP multi-lingual QA datasets and library to generate your own synthetic copies.
-- [PlainTextWikipedia](https://huggingface.co/collections/ffatty/plaintextwikipedia-multilingual-wikipedia-corpora-6b15405a35f8a6a66b46e51f) - Plain-text Wikipedia corpora for 200+ languages: one article-level Parquet dataset per language with lexical features, on Hugging Face, Kaggle, and Zenodo (DOI-archived, CC BY-SA).
 
 ## Multilingual NLP Frameworks
 
