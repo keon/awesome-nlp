@@ -646,6 +646,10 @@ Task and instruction datasets:
 - [Tülu 3 SFT Mixture](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) (2024) - open instruction-tuning data behind Tülu 3.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) - tiny NLP multi-lingual QA datasets and library to generate your own synthetic copies.
 
+Lexical resources:
+
+- [Linguabase](https://huggingface.co/datasets/linguabase/linguabase) - English words and phrases with model-estimated familiarity scores and model-ranked associations by sense, plus antonyms and word families (CC0).
+
 ## Multilingual NLP Frameworks
 
 [Back to Top](#contents)
