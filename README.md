@@ -439,6 +439,7 @@ Foundational and neural:
 - [Neural Architectures for NER (Lample et al.)](https://arxiv.org/abs/1603.01360) - BiLSTM-CRF, the long-time go-to NER architecture.
 - [Flair](https://github.com/flairNLP/flair) - contextual string embeddings, strong NER across languages.
 - [spaCy NER](https://spacy.io/usage/linguistic-features#named-entities) - production-ready.
+- [repostal](https://github.com/brightertiger/repostal) - multilingual address parser (token labelling into house number, road, city, postcode, ...) with a small transformer on CPU via ONNX Runtime; pip and npm install.
 
 Open and instruction-following IE:
 
