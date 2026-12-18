@@ -634,6 +634,7 @@ Task and instruction datasets:
 - [Universal Dependencies](https://universaldependencies.org/) - cross-linguistically consistent treebank annotation, 100+ languages.
 - [Tülu 3 SFT Mixture](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) (2024) - open instruction-tuning data behind Tülu 3.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) - tiny NLP multi-lingual QA datasets and library to generate your own synthetic copies.
+- [Health Vietnam Multilingual Medical Corpus](https://github.com/healthvietnam/healthvietnam.com) - open CC-BY-4.0 medical and clinical reference corpus spanning 15 languages (including low-resource Southeast Asian locales `vi`, `km`, `lo`, `my`, `th`, `id`), with structured topic exports (`exports/*.csv`, `locales/`, Zenodo DOI `10.5281/zenodo.25181432`) for cross-lingual health QA and terminology alignment.
 
 Lexical resources:
 
