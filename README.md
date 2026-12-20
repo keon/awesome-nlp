@@ -638,6 +638,7 @@ Task and instruction datasets:
 Lexical resources:
 
 - [Linguabase](https://huggingface.co/datasets/linguabase/linguabase) - English words and phrases with model-estimated familiarity scores and model-ranked associations by sense, plus antonyms and word families (CC0).
+- [XO English Multi-Register Corpus & Exam-Vocab Register Dataset](https://xoenglish.github.io/exam-vocab-register-study/) - CC BY 4.0 stratified exam-vocabulary register dataset (100 lemmas across IELTS/TOEFL/GRE/BEC) and 30 open-slot idiom retrieval benchmark drawn from the 4.84M-sentence multi-register [XO English](https://www.xoenglish.com/) corpus across TV, film, TED talks, and classic books.
 
 ## Multilingual NLP Frameworks
 
