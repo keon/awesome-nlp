@@ -230,6 +230,7 @@ Material can be found [here](https://github.com/aws-samples/aws-machine-learning
   - [COMET](https://github.com/Unbabel/COMET) - learned metrics for machine translation evaluation.
   - [LangTest](https://github.com/PacificAI/langtest) - 60+ test types for NLP model robustness, bias, and fairness.
    - [yasbd-lib](https://github.com/speedyk-005/yasbd-lib) - High-accuracy, rule-based sentence boundary detector (SBD). Drop-in pysbd adapter, streaming APIs, CLI, and a spaCy component across 39+ languages.
+  - [splytters](https://github.com/gxlarson/splytters) - Python library for adversarial, overlap, and distribution-balanced train/test splits using text embeddings and linguistic difficulty sorters (length, readability, perplexity, lexical diversity, vocabulary rarity, gzip complexity). Includes a scikit-learn-compatible API, interactive demo at [splytters.com](https://splytters.com), and paper at [arXiv:2611.40376](https://arxiv.org/abs/2611.40376).
 
 - <a id="c++">**C++** - C++ Libraries</a> | [Back to Top](#contents)
   - [InsNet](https://github.com/chncwang/InsNet) - A neural network library for building instance-dependent NLP models with padding-free dynamic batching.
