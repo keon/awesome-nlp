@@ -634,6 +634,7 @@ Task and instruction datasets:
 - [Universal Dependencies](https://universaldependencies.org/) - cross-linguistically consistent treebank annotation, 100+ languages.
 - [Tülu 3 SFT Mixture](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) (2024) - open instruction-tuning data behind Tülu 3.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) - tiny NLP multi-lingual QA datasets and library to generate your own synthetic copies.
+- [Pushto Dictionary 1000](https://huggingface.co/datasets/Aziz0346/pushto-dictionary-1000-words) - 1,000 Pashto words with English glosses, romanization, Urdu glosses, part-of-speech tags and source URLs for every row. CC BY 4.0; DOI: [10.5281/zenodo.25469680](https://doi.org/10.5281/zenodo.25469680).
 
 Lexical resources:
 
