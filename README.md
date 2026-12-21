@@ -163,6 +163,7 @@ Material can be found [here](https://github.com/aws-samples/aws-machine-learning
 * [Cohere LLM University](https://cohere.com/llmu) - free course on LLMs, embeddings, semantic search, and NLP applications.
 * [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) - hands-on work with Transformers, Datasets, and Tokenizers.
 * [NLP Demystified](https://www.nlpdemystified.org/) - Free beginner-friendly course covering NLP fundamentals through transformers, with Python/Jupyter notebooks.
+* [Intuitive AI Academy](https://www.intuitiveai.academy/) - paid interactive course on how language models work, from tokenization, embeddings and attention to pre-training, post-training and vision-language models, with a free preview.
 
 
 ### Books
