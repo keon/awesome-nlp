@@ -638,6 +638,7 @@ Task and instruction datasets:
 Lexical resources:
 
 - [Linguabase](https://huggingface.co/datasets/linguabase/linguabase) - English words and phrases with model-estimated familiarity scores and model-ranked associations by sense, plus antonyms and word families (CC0).
+- [Word Atlas](https://github.com/designfuchen/word-atlas) - 7,298 English academic vocabulary entries (IELTS/TOEFL/AWL) with bespoke visual-memory scene illustrations, bilingual definitions, structured JSON chunks, and word-relation fields (word families, synonyms, and antonyms) (CC BY 4.0).
 
 ## Multilingual NLP Frameworks
 
