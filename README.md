@@ -917,6 +917,7 @@ Resources organized by human language. Click a section to expand.
 - [FudanNLP](https://github.com/FudanNLP/fnlp) - Java library for Chinese text processing.
 - [HanLP](https://github.com/hankcs/HanLP) - multilingual NLP library with strong Chinese support.
 - [LTP](https://github.com/HIT-SCIR/ltp) - HIT Language Technology Platform: segmentation, POS, NER, parsing.
+- [zh-quantity-date](https://github.com/lucha0404/zh-quantity-date) - Python library for parsing Chinese quantities and dates while preserving units, bounds and missing years.
 
 ### Models and Embeddings
 
