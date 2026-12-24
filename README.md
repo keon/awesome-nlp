@@ -302,6 +302,7 @@ Material can be found [here](https://github.com/aws-samples/aws-machine-learning
 - <a id="rust">**Rust**</a> | [Back to Top](#contents)
   - [whatlang](https://github.com/greyblake/whatlang-rs) — Natural language recognition library based on trigrams
   - [rust-bert](https://github.com/guillaume-be/rust-bert) - Ready-to-use NLP pipelines and Transformer-based models
+  - [lect](https://github.com/LiJiaHua1024/lect) - High-accuracy Rust/Python/WASM language identification library (31 MB, ~5 µs, zero Python runtime dependencies; 95.45% ELD 60L, 89.27% Lingua 75L) with 25 informal romanizations (pinyin, romaji, Hinglish, Arabizi), code/noise abstention, and multi-language segmentation.
 
 - <a id="NLP++">**NLP++** - NLP++ Language</a> | [Back to Top](#contents)
   - [VSCode Language Extension](https://marketplace.visualstudio.com/items?itemName=dehilster.nlp) - NLP++ Language Extension for VSCode
