@@ -785,6 +785,7 @@ A trend-defining direction in 2024-2026: models that produce explicit reasoning 
 - [MUCH](https://arxiv.org/abs/2511.17081) (2025) - multilingual claim-hallucination benchmark across English, French, Spanish, German with token-level logits released for principled UQ evaluation.
 - [HalluHard](https://arxiv.org/abs/2602.01031) (2026) - hard multi-turn hallucination benchmark for citation-required responses; ~30% hallucination rates persist even with web search.
 - [CURE: Think Through Uncertainty](https://arxiv.org/abs/2604.12046) (2026) - trains models to reason about claim-level uncertainty before generating; large gains on biography factuality and FactBench AUROC.
+- [Citation Integrity Benchmark 2026](https://github.com/lewis-hue/citation-integrity-benchmark-2026) (2026) - MIT-licensed reproducible benchmark for evaluating LLM citation hallucination, retraction detection, BibTeX metadata drift, and academic prose integrity against Crossref and OpenAlex.
 
 ### Probing and Interpretability
 
