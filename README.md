@@ -634,6 +634,7 @@ Task and instruction datasets:
 - [Universal Dependencies](https://universaldependencies.org/) - cross-linguistically consistent treebank annotation, 100+ languages.
 - [Tülu 3 SFT Mixture](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) (2024) - open instruction-tuning data behind Tülu 3.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) - tiny NLP multi-lingual QA datasets and library to generate your own synthetic copies.
+- [US Multi-Platform E-Commerce Reviews Benchmark (2027)](https://github.com/pangolinfo/us-retail-reviews-benchmark-2027) - 10,340 zero-PII customer reviews across 6 US retailers (Target, Home Depot, Walmart, Lowe's, Costco, Best Buy) with star ratings, verified-purchase, and syndication flags for sentiment analysis and cross-platform bias evaluation (MIT).
 
 Lexical resources:
 
