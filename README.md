@@ -96,6 +96,8 @@ Where to follow current NLP research:
 * [ACL Rolling Review](https://aclrollingreview.org/) - the rolling review process feeding ACL-affiliated venues.
 * [The Gradient](https://thegradient.pub/) - long-form essays on ML and NLP research.
 * [Visual NLP Paper Summaries](https://amitness.com/#category=nlp) - illustrated summaries of recent papers.
+* [BenchAtlas](https://otterllm.github.io/BenchAtlas) - interactive temporal atlas mapping all public Hugging Face benchmarks across years and up-to-date to track how NLP and LM evaluation tasks cluster, saturate, and evolve; [code](https://github.com/OtterLLM/BenchAtlas).
+
 
 ### Historical highlights
 
