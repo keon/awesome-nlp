@@ -325,6 +325,8 @@ Material can be found [here](https://github.com/aws-samples/aws-machine-learning
 - [StarSpace](https://github.com/facebookresearch/StarSpace) *(archived)* - framework for learning embeddings of words, documents, and other entities.
 - [ReVerb](https://github.com/knowitall/reverb/) - early Java implementation of open information extraction at web scale.
 - [Epic](https://github.com/dlwh/epic) *(archived)* - Scala statistical parser and structured prediction framework.
+* [WinkLang](https://github.com/nonacosa/winklang) - Apache-2.0 10.25 MiB INT4 ONNX model for English phrase and idiom disambiguation (0.9277 Macro-F1, 1.13 ms CPU p50) with an interactive 31-case playground.
+
 
 ### Services
 
