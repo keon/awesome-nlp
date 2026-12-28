@@ -163,6 +163,7 @@ Material can be found [here](https://github.com/aws-samples/aws-machine-learning
 * [Cohere LLM University](https://cohere.com/llmu) - free course on LLMs, embeddings, semantic search, and NLP applications.
 * [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) - hands-on work with Transformers, Datasets, and Tokenizers.
 * [NLP Demystified](https://www.nlpdemystified.org/) - Free beginner-friendly course covering NLP fundamentals through transformers, with Python/Jupyter notebooks.
+* [Transformers from Scratch to Production](https://github.com/mlsamurai/transformers-from-scratch): Free course that builds an English–Russian translator in PyTorch, with BPE tokenization, beam search and evaluation with chrF and COMET. Every lesson is a notebook for Kaggle or Colab.
 
 
 ### Books
