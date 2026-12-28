@@ -734,6 +734,10 @@ Long-context evaluation:
 - [LongBench v2](https://arxiv.org/abs/2412.15204) (2025) - 503 expert-crafted multiple-choice questions spanning 8K-2M-word contexts with deep multi-hop reasoning; humans score 53.7% under time pressure.
 - [U-NIAH](https://arxiv.org/abs/2503.00353) (2025) - extends needle-in-haystack with multi-needle and nested configurations; shows RAG mitigates lost-in-the-middle for smaller LLMs but degrades reasoning models.
 
+Agent trace evaluation:
+
+- [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - Agentic AI Testing platform for deterministic offline trajectory checks on recorded agent traces in CI without API keys or an LLM judge.
+
 ### Reasoning and Test-Time Compute
 
 A trend-defining direction in 2024-2026: models that produce explicit reasoning traces and benefit from extra inference compute.
