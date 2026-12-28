@@ -634,6 +634,7 @@ Task and instruction datasets:
 - [Universal Dependencies](https://universaldependencies.org/) - cross-linguistically consistent treebank annotation, 100+ languages.
 - [Tülu 3 SFT Mixture](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) (2024) - open instruction-tuning data behind Tülu 3.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) - tiny NLP multi-lingual QA datasets and library to generate your own synthetic copies.
+- [StayLocal](https://github.com/Mine-FNL/staylocal) - open-book extraction benchmark of 140 documents across seven subsets and four difficulty levels, scored on exact fields, evidence spans and abstention.
 
 Lexical resources:
 
