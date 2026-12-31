@@ -523,6 +523,7 @@ Evaluation:
 - [COMET](https://github.com/Unbabel/COMET) - learned machine translation evaluation metrics, with reference-based and reference-free models.
 - [sacrebleu](https://github.com/mjpost/sacrebleu) - reproducible BLEU/chrF/TER scoring.
 - [BERTScore](https://github.com/Tiiiger/bert_score) - similarity-based generation metric.
+- [OmniDocStructBench](https://github.com/omnidocai/OmniDocStructBench) - Open benchmark (Apache-2.0 code; WikiStruct data CC BY-SA 4.0) evaluating document layout detection and reading-order accuracy for translation-ready document machine translation.
 
 LLM-based:
 
