@@ -362,6 +362,7 @@ NLP as API with higher level functionality such as NER, Topic tagging and so on 
 - [Argilla](https://github.com/argilla-io/argilla) - open-source platform for collecting human feedback, building NLP and LLM datasets, and curating preference data.
 - [Label Studio](https://github.com/HumanSignal/label-studio) - open-core multi-modal labeling platform; widely used for NLP labeling.
 - [Potato](https://github.com/davidjurgens/potato) - Free, open-source annotation tool covering 21+ task types (classification, span, coreference, entity linking, agent trace evaluation) with built-in MACE quality control, attention checks, AI-assisted labeling, and 300+ example tasks.
+- [Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator) - Free browser calculator for percent agreement, Cohen's kappa, Fleiss' kappa and Krippendorff's alpha, with CSV/TSV loading, result download and shareable links.
 
 
 ## Tasks and Methods
