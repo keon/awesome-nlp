@@ -616,6 +616,7 @@ Dataset hubs and lists:
 - [HuggingFace Datasets Hub](https://huggingface.co/datasets) - the central index for modern NLP datasets, with versioned, streamable loaders.
 - [nlp-datasets](https://github.com/niderhoff/nlp-datasets) - large collection of NLP datasets.
 - [gensim-data](https://github.com/RaRe-Technologies/gensim-data) - data repository for pretrained NLP models and NLP corpora.
+- [Awesome Conversation Datasets](https://github.com/thehumanintelligence/awesome-conversation-datasets) - text and audio dialogue corpora with size, languages, licence and commercial use checked at each source (CC0).
 
 Pretraining-scale corpora (open):
 
